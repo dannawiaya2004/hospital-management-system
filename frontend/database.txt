@@ -1,0 +1,4 @@
+CREATE TABLE `project`.`doctors` ( `name` VARCHAR(20) NOT NULL , `age` INT NOT NULL , `gender` VARCHAR(20) NOT NULL , `phone` INT NOT NULL , `type` VARCHAR(20) NOT NULL ) ENGINE = InnoDB;
+
+
+INSERT INTO `doctors` (`name`, `age`, `gender`, `phone`, `type`) VALUES ('chloe zaatar', '27', 'female', '70123456', 'dermatologist'), ('john saloum', '55', 'male', '81123456', 'cardiologist'), ('mohamad omar', '27', 'male', '76123456', 'neurologist'), ('Sara eter', '46', 'female', '71123456', 'Psychiatrist'), ('samia eter', '46', 'female', '80123456', 'psychiatrist');
